@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Finance Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Personal Finance Dashboard</h1>
+  </header>
+  <main>
+    <section id="add-transaction">
+      <input type="text" id="description" placeholder="Description">
+      <input type="number" id="amount" placeholder="Amount">
+      <select id="type">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <button id="add-btn">Add Transaction</button>
+    </section>
+
+    <section id="summary">
+      <p>Total Income: $<span id="total-income">0</span></p>
+      <p>Total Expenses: $<span id="total-expense">0</span></p>
+      <p>Balance: $<span id="balance">0</span></p>
+    </section>
+
+    <canvas id="chart"></canvas>
+
+    <section id="transactions-list">
+      <h2>Transactions</h2>
+      <ul id="transactions"></ul>
+    </section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
